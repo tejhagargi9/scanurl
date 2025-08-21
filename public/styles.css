@@ -1,0 +1,20 @@
+:root{--bg:#0b1020;--card:#111733;--text:#eaf0ff;--muted:#a7b3d1;--accent:#5b8cff;--danger:#ff6b6b;--ok:#4ad97b}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+.container{max-width:960px;margin:0 auto;padding:24px}
+header h1{margin:0 0 4px 0}
+header p{margin:0;color:var(--muted)}
+form{display:grid;grid-template-columns:1fr 160px 140px;gap:12px;align-items:end;margin:16px 0}
+label{grid-column:span 3;color:var(--muted);font-size:12px}
+input{width:100%;padding:10px 12px;border-radius:8px;border:1px solid #273054;background:var(--card);color:var(--text)}
+button{padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:white;font-weight:600;cursor:pointer}
+#status{margin:8px 0;color:var(--muted)}
+.card{background:var(--card);border:1px solid #1b2243;border-radius:12px;margin:12px 0;padding:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;border:1px solid #33407a;color:#c7d3ff;margin-right:6px}
+.issue{border-left:3px solid #33407a;padding-left:8px;margin:6px 0}
+.issue.high{border-color:var(--danger)}
+.issue.medium{border-color:#ffb74d}
+.issue.low{border-color:#ffd54f}
+.issue.info{border-color:#64b5f6}
+.ok{color:var(--ok)}
